@@ -1,1 +1,1 @@
-Thanks for using LavaScript
+Thanks for using LavaScript.  [Return to wiki home](https://github.com/LavaTheif/LavaScript/wiki)
