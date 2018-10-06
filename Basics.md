@@ -42,5 +42,10 @@ A function can then be called like this:
 greet("Bob");//Prints "Hello, Bob"
 greet(1010);//Prints "Hello, 1010"
 ```
+Functions can also return values with the `return` keyword.  If no value is specified, then the program just exits the function, else the value specified is returned.
 
 ## For and While loops
+
+## If and Else Statements
+
+## Imports and Instances
